@@ -92,12 +92,3 @@ python3 -m server.follower --server-id 2
 ```bash
 python3 -m client.client
 ```
-
-## Phase 1 Progress
-
-- [x] Project structure established.
-- [x] Dependencies defined.
-- [x] Configuration and logging implemented.
-- [x] Packet protocol (length-prefixed JSON) defined.
-- [x] Database schema and connection management ready.
-- [x] Server and Client entry points functional.
